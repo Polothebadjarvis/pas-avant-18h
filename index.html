@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Pas avant 18 h</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://polothebadjarvis.github.io/pas-avant-18h/">
+<meta property="og:title" content="Pas avant 18 h">
+<meta property="og:description" content="Scellée jusqu'à 18 h.">
+<meta property="og:image" content="https://polothebadjarvis.github.io/pas-avant-18h/vignette.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="https://polothebadjarvis.github.io/pas-avant-18h/vignette.jpg">
+<link rel="icon" type="image/jpeg" href="https://polothebadjarvis.github.io/pas-avant-18h/vignette.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Metal+Mania&display=swap">
+<style>
+:root{color-scheme:dark;--v:#d9e02e;--p:#6a2c91;--b:#f3f6ea}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#000;color:var(--b);font:17px/1.7 Figtree,"Helvetica Neue",sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.mm{font-family:"Metal Mania",Impact,serif;font-weight:400;line-height:1}
+#scene{position:relative;height:100%;min-height:480px;overflow:hidden;background:#000}
+#cadre{position:absolute;top:0;left:50%;height:100%;aspect-ratio:2/3;transform:translateX(-50%)}
+#cadre img{width:100%;height:100%;display:block;transform:scale(.8);transform-origin:50% 55%}
+#halo{position:absolute;inset:0;background:radial-gradient(ellipse 60% 45% at 50% 48%,rgba(150,70,210,.5),transparent 70%);opacity:0;pointer-events:none}
+.pret #halo{animation:halo 2.2s ease-in-out infinite}
+@keyframes halo{50%{opacity:1}}
+#can{position:absolute;left:28%;top:16%;width:44%;height:67%;border:0;padding:0;background:none;cursor:pointer;border-radius:24px;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+#can:focus-visible{outline:3px solid var(--v);outline-offset:4px}
+#haut,#bas{position:absolute;left:0;right:0;text-align:center;padding:0 16px;pointer-events:none}
+#haut{top:0;padding-top:max(18px,3.2vh);height:16%;background:linear-gradient(#000 35%,transparent)}
+#bas{bottom:0;padding:9vh 16px max(20px,3vh);background:linear-gradient(transparent,rgba(0,0,0,.82) 45%,#000)}
+h1{margin:0;font-size:clamp(34px,6vh,54px);color:var(--v);text-shadow:0 0 26px rgba(150,70,210,.9)}
+#temps{margin:0;font-size:clamp(38px,7.4vh,64px);color:#fff;text-shadow:0 0 22px rgba(150,70,210,1),0 2px 0 #000;font-variant-numeric:tabular-nums;min-height:1em}
+#mot{margin:8px 0 0;font-weight:600;font-size:16px;color:#e6dcf2}
+.non #cadre{animation:non .45s}
+@keyframes non{20%{transform:translateX(calc(-50% - 10px)) rotate(-1.2deg)}40%{transform:translateX(calc(-50% + 10px)) rotate(1.2deg)}60%{transform:translateX(calc(-50% - 6px))}80%{transform:translateX(calc(-50% + 4px))}}
+.ouvre #cadre{animation:secoue .9s both}
+@keyframes secoue{0%,100%{transform:translateX(-50%)}10%,30%,50%,70%{transform:translateX(calc(-50% - 7px)) rotate(-.8deg)}20%,40%,60%,80%{transform:translateX(calc(-50% + 7px)) rotate(.8deg)}90%{transform:translateX(-50%) scale(1.06)}}
+#mousse{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+#flot{position:fixed;inset:0;background:var(--p);z-index:2;clip-path:circle(0 at 50% 18%);pointer-events:none}
+#flot.va{clip-path:circle(150% at 50% 18%);transition:clip-path .75s cubic-bezier(.6,0,.3,1)}
+#flot.part{opacity:0;transition:opacity .9s}
+#page{background:#120c18;min-height:100%}
+#lettre{--d:#cdbbe6;outline:0;margin:0 auto;padding:clamp(56px,12vh,110px) max(26px,7vw) clamp(72px,14vh,130px);max-width:640px}
+#lettre p{margin:0 0 1.35em;white-space:pre-line;overflow-wrap:break-word;text-wrap:pretty;color:#fff;font-size:17.5px;line-height:1.75}
+#lettre h2{font:400 clamp(46px,13vw,68px)/1 "Metal Mania",Impact,serif;color:var(--d);margin:0 0 .8em}
+
+#lettre .fin{font:400 clamp(32px,9vw,44px)/1.2 "Metal Mania",Impact,serif;color:var(--d);margin:1.2em 0 0}
+.vient{animation:vient .8s both}
+@keyframes vient{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="scene">
+  <div id="cadre">
+    <img src="canette.jpg" alt="Une canette jaune chartreuse givrée, un cœur violet piqué d'épingles, et le nom Albane">
+    <div id="halo"></div>
+    <button id="can" aria-describedby="mot" aria-label="La canette d'Albane"></button>
+  </div>
+  <div id="haut"><h1 id="titre" class="mm">Pas avant 18 h</h1></div>
+  <div id="bas">
+    <p id="temps" class="mm" role="timer"></p>
+    <p id="mot" aria-live="polite">Ta canette s'ouvre aujourd'hui à 18 h</p>
+  </div>
+</main>
+<div id="flot"></div>
+<canvas id="mousse"></canvas>
+<div id="page" hidden>
+  <article id="lettre" tabindex="-1"></article>
+</div>
+<script>
+{
+  const HEURE = Date.UTC(2026, 11, 22, 17, 0, 0); // 22/12/2026, 18 h à Paris
+  const PLI = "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", IV = "a178a27ce3043dfe70a8231a765888ed", CLE = location.hash.slice(1), VU = "pa18-vu";
+  let TEXTE = null, bloque = "", deja = false, ici = false;
+  try { deja = localStorage.getItem(VU) === "1"; ici = sessionStorage.getItem(VU) === "1"; } catch {}
+  const $ = i => document.getElementById(i), can = $("can"), scene = $("scene"), doux = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const pret = () => Date.now() >= HEURE;
+  let ouverte = false, retour;
+
+  function tic() {
+    if (ouverte) return;
+    if (bloque) { $("titre").textContent = bloque === "vu" ? "Déjà ouverte" : "Pas avant 18 h"; $("temps").textContent = bloque === "vu" ? "Une seule fois" : "Lien incomplet"; $("mot").textContent = bloque === "vu" ? "Cette canette ne s'ouvrait qu'une fois" : "Il manque la fin du lien"; scene.classList.remove("pret"); clearInterval(horloge); return; }
+    if (pret()) {
+      $("titre").textContent = "C'est l'heure"; $("temps").textContent = "Ouvre-la"; $("mot").textContent = "Touche la canette";
+      scene.classList.add("pret"); clearInterval(horloge); return;
+    }
+    const t = Math.ceil((HEURE - Date.now()) / 1000), d = n => String(n).padStart(2, "0");
+    $("temps").textContent = `${d(Math.floor(t / 3600))} : ${d(Math.floor(t / 60) % 60)} : ${d(t % 60)}`;
+  }
+  const horloge = setInterval(tic, 500);
+  if (deja && !ici) bloque = "vu";
+  else if (!/^[0-9a-f]{32}$/.test(CLE)) bloque = "lien";
+  else lire().then(t => { TEXTE = t; if (deja && ici && pret()) { ouverte = true; clearInterval(horloge); poser(); } }, () => { bloque = "lien"; tic(); });
+  tic();
+
+  async function lire() {
+    const h = s => Uint8Array.from(s.match(/../g), x => parseInt(x, 16));
+    const k = await crypto.subtle.importKey("raw", h(CLE), "AES-CBC", false, ["decrypt"]);
+    const o = Uint8Array.from(atob(PLI), c => c.charCodeAt(0));
+    const t = new TextDecoder().decode(await crypto.subtle.decrypt({name: "AES-CBC", iv: h(IV)}, k, o));
+    if (!t.startsWith("PA18\n")) throw 0;
+    return t.slice(5);
+  }
+  function poser() {
+    const blocs = TEXTE.trim().split("\n\n"), art = $("lettre");
+    blocs.forEach((b, i) => {
+      const e = document.createElement(i ? "p" : "h2"), fin = blocs.length - 1;
+      b.split(/⟦([^⟧]*)⟧/).forEach((m, j) => { if (j % 2) { const s = document.createElement("span"); s.className = m[0]; s.textContent = m.slice(2); e.append(s); } else e.append(m); });
+      if (i === 1) e.className = "tete";
+      if (i === fin) e.className = "fin";
+      if (i === fin - 1) e.className = "rdv";
+      if (i === fin - 2) e.className = "choix";
+      e.classList.add("vient"); e.style.animationDelay = .5 + Math.min(i, 5) * .16 + "s"; art.append(e);
+    });
+    try { localStorage.setItem(VU, "1"); sessionStorage.setItem(VU, "1"); } catch {}
+    scene.hidden = true; $("page").hidden = false; document.body.classList.add("lu"); scrollTo(0, 0); art.focus({preventScroll: true});
+    $("flot").classList.add("part");
+  }
+  function pschitt() {
+    try {
+      const a = new (window.AudioContext || window.webkitAudioContext)(), n = a.sampleRate * 1.4, b = a.createBuffer(1, n, a.sampleRate), d = b.getChannelData(0);
+      for (let i = 0; i < n; i++) { const t = i / a.sampleRate; d[i] = (Math.random() * 2 - 1) * (t < .03 ? .9 : .38 * Math.exp(-t * 3.4)); }
+      const src = a.createBufferSource(), f = a.createBiquadFilter(); src.buffer = b; f.type = "highpass"; f.frequency.value = 2600;
+      src.connect(f).connect(a.destination); src.start();
+    } catch {}
+  }
+  function gicler() {
+    const c = $("mousse"), g = c.getContext("2d"), r = Math.min(devicePixelRatio || 1, 2), W = innerWidth, H = innerHeight;
+    c.width = W * r; c.height = H * r; g.scale(r, r);
+    const x = W / 2, y = H * .185, t0 = performance.now(), P = [];
+    let av = t0;
+    (function f(t) {
+      const dt = Math.min((t - av) / 1000, .04), age = t - t0; av = t; g.clearRect(0, 0, W, H);
+      if (age < 900) for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + (Math.random() - .5) * 1.7, v = 200 + Math.random() * H * .9; P.push({x, y, u: Math.cos(a) * v, w: Math.sin(a) * v, r: 2 + Math.random() ** 2 * 16, c: ["#ffffff", "#cdbbe6", "#9a55d6", "#6a2c91", "#d9e02e"][Math.random() * 4 | 0]}); }
+      for (const p of P) { p.w += 1200 * dt; p.x += p.u * dt; p.y += p.w * dt; g.fillStyle = p.c; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.fill(); g.fillStyle = "rgba(255,255,255,.7)"; g.beginPath(); g.arc(p.x - p.r * .3, p.y - p.r * .3, p.r * .25, 0, 7); g.fill(); }
+      if (age < 2800) requestAnimationFrame(f); else g.clearRect(0, 0, W, H);
+    })(t0);
+  }
+  can.addEventListener("click", () => {
+    if (ouverte) return;
+    if (bloque || (pret() && !TEXTE)) { scene.classList.remove("non"); void scene.offsetWidth; scene.classList.add("non"); return; }
+    if (!pret()) {
+      scene.classList.remove("non"); void scene.offsetWidth; scene.classList.add("non"); $("mot").textContent = "Encore fermée. Reviens à 18 h";
+      clearTimeout(retour); retour = setTimeout(() => { if (!pret()) $("mot").textContent = "Ta canette s'ouvre aujourd'hui à 18 h"; }, 2500); return;
+    }
+    ouverte = true; pschitt();
+    if (doux) return poser();
+    scene.classList.remove("pret"); scene.classList.add("ouvre");
+    setTimeout(gicler, 350); setTimeout(() => $("flot").classList.add("va"), 1000); setTimeout(poser, 1800);
+  });
+}
+</script>
+</body>
+</html>
